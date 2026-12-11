@@ -1,0 +1,10 @@
+{
+  "name": "shibaura-anon-board",
+  "version": "1.0.0",
+  "description": "시바우라서 익명 게시판 — 이부시마 팬 관심사 매칭 익명 채팅",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
